@@ -1,0 +1,10 @@
+{
+ "embed_model": "models/bge-small-zh-v1.5",
+ "embed_dim": 512,
+ "n_chunks": 3381,
+ "n_docs": 63,
+ "index_type": "flat",
+ "embed_sec": 8.86,
+ "faiss_sec": 0.03,
+ "bm25_sec": 1.81
+}

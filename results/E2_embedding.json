@@ -1,0 +1,113 @@
+{
+ "experiment": "E2_embedding",
+ "runs": [
+  {
+   "config": "bge-small-zh-v1.5",
+   "summary": {
+    "n_questions": 62,
+    "recall@1": 0.3225806451612903,
+    "hit@1": 0.3225806451612903,
+    "ndcg@1": 0.3225806451612903,
+    "recall@3": 0.532258064516129,
+    "hit@3": 0.532258064516129,
+    "ndcg@3": 0.45660157315668676,
+    "recall@5": 0.5806451612903226,
+    "hit@5": 0.5806451612903226,
+    "ndcg@5": 0.48991988426457805,
+    "mrr": 0.4271505376344086,
+    "avg_latency_sec": 0.003948387096774194,
+    "config": {
+     "mode": "dense",
+     "use_rerank": false,
+     "recall_k": null
+    },
+    "embed_model": "bge-small-zh-v1.5",
+    "embed_dim": 512,
+    "embed_sec": 5.59,
+    "n_chunks": 3381,
+    "index_bytes": 6924333
+   }
+  },
+  {
+   "config": "bge-base-zh-v1.5",
+   "summary": {
+    "n_questions": 62,
+    "recall@1": 0.25806451612903225,
+    "hit@1": 0.25806451612903225,
+    "ndcg@1": 0.25806451612903225,
+    "recall@3": 0.5725806451612904,
+    "hit@3": 0.5806451612903226,
+    "ndcg@3": 0.4685509994823146,
+    "recall@5": 0.6209677419354839,
+    "hit@5": 0.6290322580645161,
+    "ndcg@5": 0.49492291449224796,
+    "mrr": 0.42123655913978497,
+    "avg_latency_sec": 0.00790967741935484,
+    "config": {
+     "mode": "dense",
+     "use_rerank": false,
+     "recall_k": null
+    },
+    "embed_model": "bge-base-zh-v1.5",
+    "embed_dim": 768,
+    "embed_sec": 28.88,
+    "n_chunks": 3381,
+    "index_bytes": 10386477
+   }
+  },
+  {
+   "config": "m3e-base",
+   "summary": {
+    "n_questions": 62,
+    "recall@1": 0.1774193548387097,
+    "hit@1": 0.1774193548387097,
+    "ndcg@1": 0.1774193548387097,
+    "recall@3": 0.3064516129032258,
+    "hit@3": 0.3064516129032258,
+    "ndcg@3": 0.26478239153226135,
+    "recall@5": 0.3709677419354839,
+    "hit@5": 0.3709677419354839,
+    "ndcg@5": 0.29186114123314394,
+    "mrr": 0.25188172043010754,
+    "avg_latency_sec": 0.007695161290322581,
+    "config": {
+     "mode": "dense",
+     "use_rerank": false,
+     "recall_k": null
+    },
+    "embed_model": "m3e-base",
+    "embed_dim": 768,
+    "embed_sec": 29.52,
+    "n_chunks": 3381,
+    "index_bytes": 10386477
+   }
+  },
+  {
+   "config": "gte-base-zh",
+   "summary": {
+    "n_questions": 62,
+    "recall@1": 0.43548387096774194,
+    "hit@1": 0.43548387096774194,
+    "ndcg@1": 0.43548387096774194,
+    "recall@3": 0.6290322580645161,
+    "hit@3": 0.6290322580645161,
+    "ndcg@3": 0.5652812585253494,
+    "recall@5": 0.6774193548387096,
+    "hit@5": 0.6774193548387096,
+    "ndcg@5": 0.5978927349422916,
+    "mrr": 0.531989247311828,
+    "avg_latency_sec": 0.007535483870967743,
+    "config": {
+     "mode": "dense",
+     "use_rerank": false,
+     "recall_k": null
+    },
+    "embed_model": "gte-base-zh",
+    "embed_dim": 768,
+    "embed_sec": 28.88,
+    "n_chunks": 3381,
+    "index_bytes": 10386477
+   }
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "doc_id": "761ea9ab3d",
+ "title": "审计工作底稿编制示例",
+ "source_file": "C:\\Users\\21552\\Desktop\\大语言模型\\data\\raw\\docx\\审计工作底稿编制示例.docx",
+ "fmt": "docx",
+ "blocks": [
+  {
+   "page": 1,
+   "text": "审计工作底稿编制示例（课程样例）",
+   "heading_path": "",
+   "kind": "text",
+   "extraction": "text",
+   "ocr_conf": null
+  },
+  {
+   "page": 1,
+   "text": "一、审计证据与底稿要求",
+   "heading_path": "一、审计证据与底稿要求",
+   "kind": "heading",
+   "extraction": "text",
+   "ocr_conf": null
+  },
+  {
+   "page": 1,
+   "text": "审计工作底稿，是指注册会计师对制定的审计计划、实施的审计程序、获取的相关审计证据，以及得出的审计结论作出的记录。注册会计师应当及时编制审计工作底稿，以实现下列目的：（一）提供充分、适当的记录，作为出具审计报告的基础；（二）提供证据，证明其按照中国注册会计师审计准则的规定执行了审计工作。",
+   "heading_path": "一、审计证据与底稿要求",
+   "kind": "text",
+   "extraction": "text",
+   "ocr_conf": null
+  },
+  {
+   "page": 1,
+   "text": "二、函证程序要点",
+   "heading_path": "二、函证程序要点",
+   "kind": "heading",
+   "extraction": "text",
+   "ocr_conf": null
+  },
+  {
+   "page": 1,
+   "text": "函证，是指注册会计师直接从第三方获取书面答复以作为审计证据的过程，书面答复可以采用纸质、电子或其他介质等形式。",
+   "heading_path": "二、函证程序要点",
+   "kind": "text",
+   "extraction": "text",
+   "ocr_conf": null
+  },
+  {
+   "page": 1,
+   "text": "| 项目 | 本期金额（万元） | 上期金额（万元） |\n| --- | --- | --- |\n| 货币资金 | 8,200 | 6,500 |\n| 应收账款 | 12,400 | 9,100 |\n| 存货 | 5,300 | 4,800 |",
+   "heading_path": "二、函证程序要点",
+   "kind": "table",
+   "extraction": "table",
+   "ocr_conf": null
+  }
+ ],
+ "meta": {
+  "synthetic_pages": 1,
+  "tables": 1
+ }
+}

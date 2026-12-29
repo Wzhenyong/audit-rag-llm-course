@@ -1,0 +1,12 @@
+{
+ "strategy": "structure",
+ "size": 512,
+ "overlap": 64,
+ "n_docs": 63,
+ "n_official_pdfs": 59,
+ "n_samples": 4,
+ "n_chunks": 3381,
+ "n_table_chunks": 48,
+ "n_doc_ids": 63,
+ "avg_chars": 208.6
+}

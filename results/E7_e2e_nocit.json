@@ -1,0 +1,31 @@
+{
+ "summary": {
+  "config": {
+   "mode": "hybrid",
+   "use_rerank": true,
+   "use_citation_constraint": false,
+   "use_refusal": true,
+   "top_k": 5,
+   "llm": "Qwen2.5-7B-Instruct-4bit",
+   "judge": "none",
+   "limit": null
+  },
+  "n": 70,
+  "errors": 0,
+  "refusal_accuracy": 1.0,
+  "refusal_correct": 8,
+  "refusal_total": 8,
+  "false_refusal_rate": 0.3064516129032258,
+  "citation_precision": 1.0,
+  "citation_coverage": 0.46774193548387094,
+  "citation_valid_total": 42,
+  "citation_all_total": 42,
+  "judge_correctness": 0.0,
+  "n_judged": 0,
+  "faithfulness": 0.0,
+  "answer_relevancy": 0.0,
+  "context_relevance": 0.0,
+  "avg_latency_answer_sec": 28.113064516129032,
+  "avg_latency_judge_sec": 0.0
+ }
+}

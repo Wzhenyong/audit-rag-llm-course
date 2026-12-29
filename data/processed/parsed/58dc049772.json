@@ -1,0 +1,65 @@
+{
+ "doc_id": "58dc049772",
+ "title": "审计报告要素示例",
+ "source_file": "C:\\Users\\21552\\Desktop\\大语言模型\\data\\raw\\md\\审计报告要素示例.md",
+ "fmt": "md",
+ "blocks": [
+  {
+   "page": 1,
+   "text": "# 审计报告要素示例（课程样例）",
+   "heading_path": "# 审计报告要素示例（课程样例）",
+   "kind": "heading",
+   "extraction": "text",
+   "ocr_conf": null
+  },
+  {
+   "page": 1,
+   "text": "## 一、审计意见段",
+   "heading_path": "## 一、审计意见段",
+   "kind": "heading",
+   "extraction": "text",
+   "ocr_conf": null
+  },
+  {
+   "page": 1,
+   "text": "注册会计师应当对财务报表是否在所有重大方面按照适用的财务报告编制基础编制发表审计意见。",
+   "heading_path": "## 一、审计意见段",
+   "kind": "text",
+   "extraction": "text",
+   "ocr_conf": null
+  },
+  {
+   "page": 1,
+   "text": "## 二、关键数据表",
+   "heading_path": "## 二、关键数据表",
+   "kind": "heading",
+   "extraction": "text",
+   "ocr_conf": null
+  },
+  {
+   "page": 1,
+   "text": "| 项目 | 本期金额（万元） | 上期金额（万元） |\n| --- | --- | --- |\n| 营业收入 | 126,000 | 108,000 |\n| 净利润 | 9,600 | 8,400 |\n| 经营活动现金流量净额 | 5,200 | 7,100 |\n| 资产负债率 | 72% | 63% |",
+   "heading_path": "## 二、关键数据表",
+   "kind": "text",
+   "extraction": "text",
+   "ocr_conf": null
+  },
+  {
+   "page": 1,
+   "text": "## 三、审计结论",
+   "heading_path": "## 三、审计结论",
+   "kind": "heading",
+   "extraction": "text",
+   "ocr_conf": null
+  },
+  {
+   "page": 1,
+   "text": "基于已执行的审计工作，注册会计师认为上述数据在所有重大方面公允反映了被审计单位的财务状况。",
+   "heading_path": "## 三、审计结论",
+   "kind": "text",
+   "extraction": "text",
+   "ocr_conf": null
+  }
+ ],
+ "meta": {}
+}

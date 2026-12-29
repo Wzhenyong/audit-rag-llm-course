@@ -1,0 +1,642 @@
+[
+  {
+    "title": "1.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829751229.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/1.pdf",
+    "sha256": "abf16f2dd012c2cb90b0df22534fc39f56f6b818332d9ff93afff373324e3b17",
+    "bytes": 574565
+  },
+  {
+    "title": "《中国注册会计师审计准则第1101号——注册会计师的总体目标和审计工作的基本要求》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829751229.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1101号——注册会计师的总体目标和审计工作的基本要求》应用指南.pdf",
+    "sha256": "abf16f2dd012c2cb90b0df22534fc39f56f6b818332d9ff93afff373324e3b17",
+    "bytes": 574565
+  },
+  {
+    "title": "2.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829761978.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/2.pdf",
+    "sha256": "2974f9a93123e078924da6dfb199a47823c717beb3be71efeb515fedc6801e5d",
+    "bytes": 797076
+  },
+  {
+    "title": "《中国注册会计师审计准则第1111号——就审计业务约定条款达成一致意见》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829761978.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1111号——就审计业务约定条款达成一致意见》应用指南.pdf",
+    "sha256": "2974f9a93123e078924da6dfb199a47823c717beb3be71efeb515fedc6801e5d",
+    "bytes": 797076
+  },
+  {
+    "title": "3.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829795889.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/3.pdf",
+    "sha256": "7da15fa46f2504c1386830f770d17810c113628843e1e0dcd493a88e829a743e",
+    "bytes": 863259
+  },
+  {
+    "title": "《中国注册会计师审计准则第1121号——对财务报表审计实施的质量管理》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829795889.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1121号——对财务报表审计实施的质量管理》应用指南.pdf",
+    "sha256": "7da15fa46f2504c1386830f770d17810c113628843e1e0dcd493a88e829a743e",
+    "bytes": 863259
+  },
+  {
+    "title": "4.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829814511.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/4.pdf",
+    "sha256": "8dcbe431f2e3c66edbb7b227e8887e6b9cf54130edca6d983bd10d956be16046",
+    "bytes": 422641
+  },
+  {
+    "title": "《中国注册会计师审计准则第1131号——审计工作底稿》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829814511.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1131号——审计工作底稿》应用指南.pdf",
+    "sha256": "8dcbe431f2e3c66edbb7b227e8887e6b9cf54130edca6d983bd10d956be16046",
+    "bytes": 422641
+  },
+  {
+    "title": "5.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829810662.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/5.pdf",
+    "sha256": "2867462b620fb1ae3f1306e13444016fa284e1e29244b7667dc7890abbb39c1c",
+    "bytes": 797319
+  },
+  {
+    "title": "《中国注册会计师审计准则第1141号——财务报表审计中与舞弊相关的责任》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829810662.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1141号——财务报表审计中与舞弊相关的责任》应用指南.pdf",
+    "sha256": "2867462b620fb1ae3f1306e13444016fa284e1e29244b7667dc7890abbb39c1c",
+    "bytes": 797319
+  },
+  {
+    "title": "6.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829831391.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/6.pdf",
+    "sha256": "2d5726b6cc2393b08220ce5d8c194fa859c526bbd6d0ad0cd67c5136f7c68661",
+    "bytes": 457780
+  },
+  {
+    "title": "《中国注册会计师审计准则第1142号——财务报表审计中对法律法规的考虑》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829831391.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1142号——财务报表审计中对法律法规的考虑》应用指南.pdf",
+    "sha256": "2d5726b6cc2393b08220ce5d8c194fa859c526bbd6d0ad0cd67c5136f7c68661",
+    "bytes": 457780
+  },
+  {
+    "title": "7.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829843768.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/7.pdf",
+    "sha256": "aa4515859225fb1c2ad6c38c1c656cb43e44e058a30dfb044fd571ffe7f499b1",
+    "bytes": 531075
+  },
+  {
+    "title": "《中国注册会计师审计准则第1151号——与治理层的沟通》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829843768.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1151号——与治理层的沟通》应用指南.pdf",
+    "sha256": "aa4515859225fb1c2ad6c38c1c656cb43e44e058a30dfb044fd571ffe7f499b1",
+    "bytes": 531075
+  },
+  {
+    "title": "8.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829855413.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/8.pdf",
+    "sha256": "e55a2ac3e3951cc743304164c880e100a1d7d02ba13513b8ece5d2efbc48596b",
+    "bytes": 418690
+  },
+  {
+    "title": "《中国注册会计师审计准则第1152号 ——向治理层和管理层通报内部控制缺陷》 应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829855413.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1152号 ——向治理层和管理层通报内部控制缺陷》 应用指南.pdf",
+    "sha256": "e55a2ac3e3951cc743304164c880e100a1d7d02ba13513b8ece5d2efbc48596b",
+    "bytes": 418690
+  },
+  {
+    "title": "9.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829856643.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/9.pdf",
+    "sha256": "2e42801bf932a40bdbc60ce4f7dbdbaa4dbf55090b97170300dd52491ecbaa55",
+    "bytes": 442336
+  },
+  {
+    "title": "《中国注册会计师审计准则第1201号——计划审计工作》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829856643.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1201号——计划审计工作》应用指南.pdf",
+    "sha256": "2e42801bf932a40bdbc60ce4f7dbdbaa4dbf55090b97170300dd52491ecbaa55",
+    "bytes": 442336
+  },
+  {
+    "title": "10.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829863868.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/10.pdf",
+    "sha256": "e6eb643df16aff5973959398aa5c773adc1ccdc1331ae7d5f18a1b6f0d143404",
+    "bytes": 582249
+  },
+  {
+    "title": "《中国注册会计师审计准则第1231号——针对评估的重大错报风险采取的应对措施》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829863868.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1231号——针对评估的重大错报风险采取的应对措施》应用指南.pdf",
+    "sha256": "e6eb643df16aff5973959398aa5c773adc1ccdc1331ae7d5f18a1b6f0d143404",
+    "bytes": 582249
+  },
+  {
+    "title": "11.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829879332.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/11.pdf",
+    "sha256": "5117f65521272b5a1d84b6f771f77e79274ac7d9a437dd95e20fb42119095aa6",
+    "bytes": 516193
+  },
+  {
+    "title": "《中国注册会计师审计准则第1241号——对被审计单位使用服务机构的考虑》 应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829879332.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1241号——对被审计单位使用服务机构的考虑》 应用指南.pdf",
+    "sha256": "5117f65521272b5a1d84b6f771f77e79274ac7d9a437dd95e20fb42119095aa6",
+    "bytes": 516193
+  },
+  {
+    "title": "12.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829885045.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/12.pdf",
+    "sha256": "df6e2a252ebf62806b3f168322fb3bd51cee50125a76982f63fce81901855a09",
+    "bytes": 424651
+  },
+  {
+    "title": "《中国注册会计师审计准则第1251号——评价审计过程中识别出的错报》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829885045.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1251号——评价审计过程中识别出的错报》应用指南.pdf",
+    "sha256": "df6e2a252ebf62806b3f168322fb3bd51cee50125a76982f63fce81901855a09",
+    "bytes": 424651
+  },
+  {
+    "title": "13.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829897530.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/13.pdf",
+    "sha256": "fb7fbb43798704f7cc0499d2fdc1b0463f5351b994a9e35ac695bc72c2973ae8",
+    "bytes": 564641
+  },
+  {
+    "title": "《中国注册会计师审计准则第1301号——审计证据》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829897530.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1301号——审计证据》应用指南.pdf",
+    "sha256": "fb7fbb43798704f7cc0499d2fdc1b0463f5351b994a9e35ac695bc72c2973ae8",
+    "bytes": 564641
+  },
+  {
+    "title": "14.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829902598.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/14.pdf",
+    "sha256": "e96aba146af766fcc1059e8b9f94d39c4e9a3d70d16f969692176376f290dc28",
+    "bytes": 396502
+  },
+  {
+    "title": "《中国注册会计师审计准则第1311号——对存货、诉讼和索赔、分部信息等特定项目获取审计证据的具体考虑》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829902598.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1311号——对存货、诉讼和索赔、分部信息等特定项目获取审计证据的具体考虑》应用指南.pdf",
+    "sha256": "e96aba146af766fcc1059e8b9f94d39c4e9a3d70d16f969692176376f290dc28",
+    "bytes": 396502
+  },
+  {
+    "title": "15.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829914284.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/15.pdf",
+    "sha256": "342dd1ebb5dff4a394601a5dc83b9790a92dff0c17875d2604de2613750dbf19",
+    "bytes": 436801
+  },
+  {
+    "title": "《中国注册会计师审计准则第1312号——函证》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829914284.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1312号——函证》应用指南.pdf",
+    "sha256": "342dd1ebb5dff4a394601a5dc83b9790a92dff0c17875d2604de2613750dbf19",
+    "bytes": 436801
+  },
+  {
+    "title": "16.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829914094.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/16.pdf",
+    "sha256": "4db6788404f5768b3d080167f44a0d07bb388f4121a482f025502be595e0e4be",
+    "bytes": 373511
+  },
+  {
+    "title": "《中国注册会计师审计准则第1313号——分析程序》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829914094.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1313号——分析程序》应用指南.pdf",
+    "sha256": "4db6788404f5768b3d080167f44a0d07bb388f4121a482f025502be595e0e4be",
+    "bytes": 373511
+  },
+  {
+    "title": "17.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829928436.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/17.pdf",
+    "sha256": "105776a55d3ff98765d35af1e7c7b0dfefaa879101e8dc1f26eafbe0d97535fa",
+    "bytes": 443455
+  },
+  {
+    "title": "《中国注册会计师审计准则第1314号——审计抽样》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829928436.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1314号——审计抽样》应用指南.pdf",
+    "sha256": "105776a55d3ff98765d35af1e7c7b0dfefaa879101e8dc1f26eafbe0d97535fa",
+    "bytes": 443455
+  },
+  {
+    "title": "18.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829939171.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/18.pdf",
+    "sha256": "270953f41a61f55c0f2bf9651f29681cc8c558f46c15856cf74e16a3c78cd12b",
+    "bytes": 571546
+  },
+  {
+    "title": "《中国注册会计师审计准则第1323号——关联方》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829939171.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1323号——关联方》应用指南.pdf",
+    "sha256": "270953f41a61f55c0f2bf9651f29681cc8c558f46c15856cf74e16a3c78cd12b",
+    "bytes": 571546
+  },
+  {
+    "title": "19.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829949768.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/19.pdf",
+    "sha256": "c3ed36681b79da92abbd8c588c5f262230a814218df08a426fa544e03698e812",
+    "bytes": 645898
+  },
+  {
+    "title": "《中国注册会计师审计准则第1324号——持续经营》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829949768.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1324号——持续经营》应用指南.pdf",
+    "sha256": "c3ed36681b79da92abbd8c588c5f262230a814218df08a426fa544e03698e812",
+    "bytes": 645898
+  },
+  {
+    "title": "20.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829958530.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/20.pdf",
+    "sha256": "66b770b335ceea64833a331ae103ce6f17d6170539a8b35f2b0b047d1a39309a",
+    "bytes": 464003
+  },
+  {
+    "title": "《中国注册会计师审计准则第1341号——书面声明》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829958530.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1341号——书面声明》应用指南.pdf",
+    "sha256": "66b770b335ceea64833a331ae103ce6f17d6170539a8b35f2b0b047d1a39309a",
+    "bytes": 464003
+  },
+  {
+    "title": "21.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829966698.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/21.pdf",
+    "sha256": "28278eb148af420a5b5bbb68f2eb97272ffcb284cbc9a9336cacfd46af8d2fe2",
+    "bytes": 892159
+  },
+  {
+    "title": "《中国注册会计师审计准则第1401号——对集团财务报表审计的特殊考虑》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829966698.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1401号——对集团财务报表审计的特殊考虑》应用指南.pdf",
+    "sha256": "28278eb148af420a5b5bbb68f2eb97272ffcb284cbc9a9336cacfd46af8d2fe2",
+    "bytes": 892159
+  },
+  {
+    "title": "22.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829975037.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/22.pdf",
+    "sha256": "d48fc528880156d1281cc3b165d51e715d4bc688b37790ee3cf1592115f1dc28",
+    "bytes": 461446
+  },
+  {
+    "title": "《中国注册会计师审计准则第1411号——利用内部审计人员的工作》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829975037.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1411号——利用内部审计人员的工作》应用指南.pdf",
+    "sha256": "d48fc528880156d1281cc3b165d51e715d4bc688b37790ee3cf1592115f1dc28",
+    "bytes": 461446
+  },
+  {
+    "title": "23.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829987808.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/23.pdf",
+    "sha256": "ae14b7cc739156a7138ce6875d151681cf1b3d891b058e24347f1c05977e6f85",
+    "bytes": 527081
+  },
+  {
+    "title": "《中国注册会计师审计准则第1421号——利用专家的工作》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829987808.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1421号——利用专家的工作》应用指南.pdf",
+    "sha256": "ae14b7cc739156a7138ce6875d151681cf1b3d891b058e24347f1c05977e6f85",
+    "bytes": 527081
+  },
+  {
+    "title": "24.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829998950.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/24.pdf",
+    "sha256": "3e59dda01b43ecc2d7b8de337602a492485782757d1677e6653119ffcf37d88a",
+    "bytes": 764273
+  },
+  {
+    "title": "《中国注册会计师审计准则第1501号——对财务报表形成审计意见和出具审计报告》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260829998950.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1501号——对财务报表形成审计意见和出具审计报告》应用指南.pdf",
+    "sha256": "3e59dda01b43ecc2d7b8de337602a492485782757d1677e6653119ffcf37d88a",
+    "bytes": 764273
+  },
+  {
+    "title": "25.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260830000588.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/25.pdf",
+    "sha256": "2e53ff1b2434748144f7a1cc8ebd1d14fc61feca3caf10e5ad2deb37e6ea3d55",
+    "bytes": 540925
+  },
+  {
+    "title": "《中国注册会计师审计准则第1504号——在审计报告中沟通关键审计事项》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260830000588.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1504号——在审计报告中沟通关键审计事项》应用指南.pdf",
+    "sha256": "2e53ff1b2434748144f7a1cc8ebd1d14fc61feca3caf10e5ad2deb37e6ea3d55",
+    "bytes": 540925
+  },
+  {
+    "title": "26.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260830018705.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/26.pdf",
+    "sha256": "06cdc8f40323f74a2d7db55d73d8cedf2093cf15dba2eb65a6006bdc6f5c941e",
+    "bytes": 699347
+  },
+  {
+    "title": "《中国注册会计师审计准则第1521号——注册会计师对其他信息的责任》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260830018705.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1521号——注册会计师对其他信息的责任》应用指南.pdf",
+    "sha256": "06cdc8f40323f74a2d7db55d73d8cedf2093cf15dba2eb65a6006bdc6f5c941e",
+    "bytes": 699347
+  },
+  {
+    "title": "27.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020240305344205067886.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/27.pdf",
+    "sha256": "deb4c2c7f36bdc1cb5c56146020d5ec12772a0285bd70d0add6ec70de25a44c9",
+    "bytes": 1665222
+  },
+  {
+    "title": "《中国注册会计师审计准则第1602号——验资》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020240305344205067886.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1602号——验资》应用指南.pdf",
+    "sha256": "deb4c2c7f36bdc1cb5c56146020d5ec12772a0285bd70d0add6ec70de25a44c9",
+    "bytes": 1665222
+  },
+  {
+    "title": "28.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260830058574.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/28.pdf",
+    "sha256": "665877b4701e97c18f91c42309811bf2b0267769cacbcff953b50afde9a82ea0",
+    "bytes": 897288
+  },
+  {
+    "title": "《中国注册会计师审计准则第1611号——商业银行财务报表审计》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260830058574.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1611号——商业银行财务报表审计》应用指南.pdf",
+    "sha256": "665877b4701e97c18f91c42309811bf2b0267769cacbcff953b50afde9a82ea0",
+    "bytes": 897288
+  },
+  {
+    "title": "29.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260830069330.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/29.pdf",
+    "sha256": "806617e8baf39685c5512530a4c70b9a87fe6783955ed69ad14691e9e7365d73",
+    "bytes": 882150
+  },
+  {
+    "title": "《中国注册会计师审计准则第1631号——财务报表审计中对环境事项的考虑》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260830069330.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1631号——财务报表审计中对环境事项的考虑》应用指南.pdf",
+    "sha256": "806617e8baf39685c5512530a4c70b9a87fe6783955ed69ad14691e9e7365d73",
+    "bytes": 882150
+  },
+  {
+    "title": "30.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260830082970.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/30.pdf",
+    "sha256": "4d7e2e35fbdbe0aee8aaddc99d4515e7982d3a059715f6c2d66b403d35983cde",
+    "bytes": 909105
+  },
+  {
+    "title": "《中国注册会计师审计准则第1633号——电子商务对财务报表审计的影响》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260830082970.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审计准则第1633号——电子商务对财务报表审计的影响》应用指南.pdf",
+    "sha256": "4d7e2e35fbdbe0aee8aaddc99d4515e7982d3a059715f6c2d66b403d35983cde",
+    "bytes": 909105
+  },
+  {
+    "title": "31.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260830099522.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/31.pdf",
+    "sha256": "66b5526b0af96d0556e85e2e0920ad21b055fb137a80f4091ee5e6d7f2428b5d",
+    "bytes": 1185704
+  },
+  {
+    "title": "《中国注册会计师审阅准则第2101号——财务报表审阅》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260830099522.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师审阅准则第2101号——财务报表审阅》应用指南.pdf",
+    "sha256": "66b5526b0af96d0556e85e2e0920ad21b055fb137a80f4091ee5e6d7f2428b5d",
+    "bytes": 1185704
+  },
+  {
+    "title": "32.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260830111508.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/32.pdf",
+    "sha256": "9b54984fd499e98041e49260d9c328e6973b14854cb9811dfe24f35bd7e7136e",
+    "bytes": 934623
+  },
+  {
+    "title": "《中国注册会计师其他鉴证业务准则第3111号——预测性财务信息的审核》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260830111508.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师其他鉴证业务准则第3111号——预测性财务信息的审核》应用指南.pdf",
+    "sha256": "9b54984fd499e98041e49260d9c328e6973b14854cb9811dfe24f35bd7e7136e",
+    "bytes": 934623
+  },
+  {
+    "title": "33.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260830137521.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/33.pdf",
+    "sha256": "e8d4481b4054d07c3fda1f2629448b83ee5209355057119dcde504601ccbe700",
+    "bytes": 680708
+  },
+  {
+    "title": "《中国注册会计师相关服务准则第4101号——对财务信息执行商定程序》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260830137521.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师相关服务准则第4101号——对财务信息执行商定程序》应用指南.pdf",
+    "sha256": "e8d4481b4054d07c3fda1f2629448b83ee5209355057119dcde504601ccbe700",
+    "bytes": 680708
+  },
+  {
+    "title": "34.",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260830147497.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/34.pdf",
+    "sha256": "e1771a3928b6dc543909fb69815121ec551aaa47c605cd0ba49b7ec537cfc4a9",
+    "bytes": 714660
+  },
+  {
+    "title": "《中国注册会计师相关服务准则第4111号——代编财务信息》应用指南",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202304/W020230410260830147497.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202304/t20230410_64066.html",
+    "notice_label": "2023应用指南34项",
+    "file": "data/raw/pdf/《中国注册会计师相关服务准则第4111号——代编财务信息》应用指南.pdf",
+    "sha256": "e1771a3928b6dc543909fb69815121ec551aaa47c605cd0ba49b7ec537cfc4a9",
+    "bytes": 714660
+  },
+  {
+    "title": "1.中国注册会计师审计准则第1211号——重大错报风险的识别和评估",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202301/W020230103596931322361.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202301/t20230103_63902.html",
+    "notice_label": "2023修订准则25项",
+    "file": "data/raw/pdf/1.中国注册会计师审计准则第1211号——重大错报风险的识别和评估.pdf",
+    "sha256": "6c92876d1c8cd4f6fb01a80afe97529817d64298d7bfbbba66b4123d0477b391",
+    "bytes": 456970
+  },
+  {
+    "title": "2.中国注册会计师审计准则第1321号——会计估计和相关披露的审计",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202301/W020230103596931351468.pdf",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202301/t20230103_63902.html",
+    "notice_label": "2023修订准则25项",
+    "file": "data/raw/pdf/2.中国注册会计师审计准则第1321号——会计估计和相关披露的审计.pdf",
+    "sha256": "edb020af0420f1b470a9d200e9c586c51001818f66d2390ab7dacfd993430f68",
+    "bytes": 442690
+  },
+  {
+    "title": "3.《中国注册会计师审计准则第1101号——注册会计师的总体目标和审计工作的基本要求》等23项准则",
+    "source_url": "https://www.cicpa.org.cn/xxfb/tzgg/202301/W020231121556491370245.zip",
+    "notice_page": "https://www.cicpa.org.cn/xxfb/tzgg/202301/t20230103_63902.html",
+    "notice_label": "2023修订准则25项",
+    "file": "data/raw/zips/3.《中国注册会计师审计准则第1101号——注册会计师的总体目标和审计工作的基本要求》等23项准则.zip",
+    "sha256": "826b55cedaf1cc83d090a0c9d62866f42cf543ff98904cf5844a26e0dcf78ebb",
+    "bytes": 7119848,
+    "kind": "zip"
+  }
+]
