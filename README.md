@@ -38,6 +38,21 @@
 - transformers 4.49.0 + bitsandbytes 0.51.0（4-bit NF4 量化）
 - sentence-transformers 3.4.1、faiss-cpu、rank-bm25、PyMuPDF、python-docx、RapidOCR、streamlit
 
+## 代码仓库与获取方式
+
+- 代码仓库主页：https://github.com/Wzhenyong/audit-rag-llm-course
+- 克隆命令：`git clone https://github.com/Wzhenyong/audit-rag-llm-course.git`
+
+说明：GitHub 仓库未包含模型权重（`models/`）、可重建的向量索引文件（`*.faiss`、`vectors.npy`）以及 59 篇官方原始 PDF（`data/raw/pdf/`），这些路径在 `.gitignore` 中被排除。全新 `git clone` 后需按以下步骤在本地重建模型、语料与索引：
+
+1. 安装依赖：按下方“快速开始”步骤 0 安装 PyTorch 与 `requirements.txt`。
+2. 下载并解析语料：运行 `python scripts/download_corpus.py` 和 `python scripts/build_corpus.py`（官方 PDF 来源与 SHA-256 记录在 `data/raw/manifest.json` 可供核对）。
+3. 下载模型（注意：全新 clone 后 `models/` 目录为空，而默认 `python scripts/download_models.py` 只下载 Qwen2.5-7B 生成模型，**不包含**向量模型 `gte-base-zh` 与重排模型 `bge-reranker-base`）：
+   - 完整复现（推荐）：`python scripts/download_models.py --all`（一次下载 Qwen2.5-7B、判分模型 Qwen2.5-3B、`gte-base-zh`、`bge-reranker-base` 以及 E1/E2 消融用的 `bge-small`/`bge-base`/`m3e`，均来自 ModelScope）。
+   - 仅跑主流程：运行 `python scripts/download_models.py` 下载 7B 生成模型，另从 ModelScope 下载 `AI-ModelScope/gte-base-zh` 至 `models/gte-base-zh`、`Xorbits/bge-reranker-base` 至 `models/bge-reranker-base`；复现 E1/E2 消融需再执行 `python scripts/download_models.py --ablations` 下载 `bge-small-zh-v1.5` 等三个消融向量模型，并用 `scripts/build_index.py` 构建 `data/processed/base_index_bge_small` 索引后运行 E1。
+4. 构建最终索引：仓库已随附索引语料切分文件 `data/processed/chunks_index.jsonl`，无需重新解析与切分，安装模型后直接执行：
+   `python scripts/build_index.py data/processed/chunks_index.jsonl models/gte-base-zh data/processed/index_gte`
+
 ## 快速开始
 
 ```powershell

@@ -188,7 +188,7 @@
  "models/gte-base-zh/tokenizer.json": "fe020a4c6284052a6487f75005e91662262981c52642513af25772669c278a1e",
  "models/gte-base-zh/tokenizer_config.json": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
  "models/gte-base-zh/vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
- "README.md": "3e700ab044c6bf483d5be34964d5ccef76c49a75fb6fccfffddc1482211b4f53",
+ "README.md": "9a2935d9ee0823fc290d97b24972c8909290347a7738a451f030fad187b0b28f",
  "report/figures/architecture.png": "1c46607209ea86dc93ac5162911a071c474b798a17708c6feea449b838538a9c",
  "report/figures/e1_chunk_strategy.png": "a273a4a7b640944a04f587f8796b6cbb8f708f543d120d828ad5939d8d7ee87f",
  "report/figures/e1_overlap.png": "6e0715b4d7499d6420d65fde4685342380fbd0b86c6b6eacb3959aec31284bb2",
@@ -196,9 +196,9 @@
  "report/figures/e3_e4_retrieval.png": "a1d1aa17c64b2738e7ce33f0f7329d2003ea541439ae981377c84c451fdc134b",
  "report/figures/e5_topk.png": "773735ccabd5ad6a4d1e1e5e9c59414e3698a3ed3c5a0ad529cc323933492cb7",
  "report/results_tables.md": "57295d751d6d591aefe60117796579ab144281d6e04fe95531ab1bc32dccf395",
- "report/实验报告.md": "bdbee33983b3a2b60dd72199af6f36ce6eee2e19217320ae5f5239cdf2c54a8b",
- "report/审计领域RAG系统实验报告.docx": "e5f5101aac4a7bc9df81116d3155694b769c9f81c1f962ad5edc845d705d349e",
- "report/审计领域RAG系统实验报告.pdf": "feb9b80b9c191c42efc716dc38527c2cb4be39389a0ae803b77f8944408f55cb",
+ "report/实验报告.md": "ef01f3614dde7e7c67d471ea79949aa04ccdab02ae5a2c94a539ce1896895de2",
+ "report/审计领域RAG系统实验报告.docx": "264cd53aae55a7ff7b1108ec2f051ed12407e4dd36d82a80d664133d679b2d05",
+ "report/审计领域RAG系统实验报告.pdf": "7ee61da2051254093ac3c95130d8a3e2b4256f16481d6b4beef169158a9f96f2",
  "report/检索与生成评估报告.docx": "5b23b8b391dd087e3ab65033ea86257118b9254c98754123a3c52568cb455f48",
  "report/检索与生成评估报告.md": "4ae49beba2ad4bdf1c97e52ba2bbcff65f7bdce121082ae39c5d2b9a9e11ac9a",
  "report/检索与生成评估报告.pdf": "8fff62de7dcc78588088547db8f5e0edb1a9201b39e31773f0b3b6e547151baf",
@@ -255,6 +255,7 @@
  "src/retrieval.py": "8139d1cfd3f09268b549c81834961acfba87655404a2a51289e07635da1c1804",
  "src/utils.py": "be34d474a39d5c98b1098043ed0bb119604a6cebbd886ead349bac782f2415ba",
  "tests/test_core.py": "a39e1b301eb34fbdab6543685b3991a5b9b687789a4519ca9d306462f6b35fc8",
- "交付说明.md": "e722569e46dd1e4d6efb45cddb336f988b15277bde9140f876481dc759394f4d",
- "启动.cmd": "c3d3fe41fe55613b87245fcf84d5d817fca1949da053c4aceadeead6c50f3161"
+ "交付说明.md": "52d661723a9e5d7166a293938c0d51bcc4bce2da7076563a2c775fb62f920f92",
+ "启动.cmd": "c3d3fe41fe55613b87245fcf84d5d817fca1949da053c4aceadeead6c50f3161",
+ ".gitignore": "cf95e550bcd32950140664a6e6f86413c0d666339af417547c3f98b4a3101f36"
 }
