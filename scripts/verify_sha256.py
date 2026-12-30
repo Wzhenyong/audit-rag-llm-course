@@ -46,8 +46,11 @@ def digest_matches(path: Path, expected: str) -> bool:
     if hashlib.sha256(data).hexdigest() == expected:
         return True
     if path.suffix.lower() in TEXT_SUFFIXES or path.name in TEXT_NAMES:
-        normalized = data.replace(b"\r\n", b"\n")
-        return hashlib.sha256(normalized).hexdigest() == expected
+        lf = data.replace(b"\r\n", b"\n")
+        if hashlib.sha256(lf).hexdigest() == expected:
+            return True
+        crlf = lf.replace(b"\n", b"\r\n")
+        return hashlib.sha256(crlf).hexdigest() == expected
     return False
 
 
