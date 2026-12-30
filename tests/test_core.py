@@ -8,6 +8,7 @@ import hashlib
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -114,6 +115,22 @@ class TestVerifySha(unittest.TestCase):
         self.assertEqual(mismatch, [])
         ok2, mm2, _ = verify_entries(ROOT, {"README.md": "0" * 64})
         self.assertEqual((ok2, mm2), ([], ["README.md"]))
+        lf_bytes = b"a = 1\nb = 2\n"
+        png_lf = b"\x89PNG\r\n\x1a\nabc\n"
+        fake_files = {
+            "demo.py": lf_bytes.replace(b"\n", b"\r\n"),  # CRLF checkout of LF text
+            "demo.png": png_lf.replace(b"\n", b"\r\n"),    # binary containing CRLF
+        }
+        with mock.patch.object(Path, "is_file", autospec=True,
+                               side_effect=lambda p: Path(p).name in fake_files), \
+             mock.patch.object(Path, "read_bytes", autospec=True,
+                               side_effect=lambda p: fake_files[Path(p).name]):
+            expected_lf = hashlib.sha256(lf_bytes).hexdigest()
+            ok3, mm3, _ = verify_entries(ROOT, {"demo.py": expected_lf})
+            self.assertEqual((ok3, mm3), (["demo.py"], []))
+            png_norm_sha = hashlib.sha256(png_lf).hexdigest()
+            ok4, mm4, _ = verify_entries(ROOT, {"demo.png": png_norm_sha})
+            self.assertEqual((ok4, mm4), ([], ["demo.png"]))  # binary never normalized
 
 
 if __name__ == "__main__":

@@ -10,6 +10,8 @@ Notes:
   intentionally excludes models/, data/raw/pdf/, data/raw/zips/ and FAISS index
   files, so `git clone` users should pass --git-only (or download the resources
   first and run the full check).
+  Text files tolerate LF vs CRLF line-ending conversion performed by Git
+  (core.autocrlf) on checkout; binary files are always hashed byte-for-byte.
 """
 from __future__ import annotations
 
@@ -31,6 +33,24 @@ def sha256_of(path: Path) -> str:
     return h.hexdigest()
 
 
+TEXT_SUFFIXES = {
+    ".py", ".md", ".json", ".jsonl", ".csv", ".txt", ".cmd", ".bat",
+    ".ps1", ".yml", ".yaml", ".toml", ".cfg", ".ini",
+}
+TEXT_NAMES = {".gitignore", ".gitattributes"}
+
+
+def digest_matches(path: Path, expected: str) -> bool:
+    """Match exact bytes, or text content normalized to LF (Git autocrlf safe)."""
+    data = path.read_bytes()
+    if hashlib.sha256(data).hexdigest() == expected:
+        return True
+    if path.suffix.lower() in TEXT_SUFFIXES or path.name in TEXT_NAMES:
+        normalized = data.replace(b"\r\n", b"\n")
+        return hashlib.sha256(normalized).hexdigest() == expected
+    return False
+
+
 def verify_entries(root: Path, entries: dict[str, str]) -> tuple[list[str], list[str], list[str]]:
     """Return (ok_paths, mismatch_paths, missing_paths) for the given mapping."""
     ok, mismatch, missing = [], [], []
@@ -38,7 +58,7 @@ def verify_entries(root: Path, entries: dict[str, str]) -> tuple[list[str], list
         p = root / rel
         if not p.is_file():
             missing.append(rel)
-        elif sha256_of(p) != entries[rel]:
+        elif not digest_matches(p, entries[rel]):
             mismatch.append(rel)
         else:
             ok.append(rel)

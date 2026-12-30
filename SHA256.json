@@ -245,7 +245,7 @@
  "scripts/run_ablation_final.py": "8da3823f2c48fdff8c4bb06b6745b192722411b2e84120d06b4314f6a666f586",
  "scripts/run_e2e.py": "e1761617675a6a1aa716d7803a015158f651d6b79467f63ae4cad38597936bcb",
  "scripts/test_llm.py": "daf71fcdf38a6d4cf22974022504c5ea8c748c68cf516ca086cfcb3be5d8a7ed",
- "scripts/verify_sha256.py": "c0953dab1762b6de36c015e7a98b419772e1600cf0db808a63de2ae989a04a1c",
+ "scripts/verify_sha256.py": "a0f765416c34ca82faa2f8ef56c9736b49ebeac85821e079e7ccf92ab6021b97",
  "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
  "src/chunk.py": "5956e10ecc53478d6e07424195b37ebcc1f807152fd9c75965344fabad124d55",
  "src/config.py": "09f28722a0e7c6dfce5e4e8b0c10135163d8120d10b33bdba420d10d8a43b5d2",
@@ -257,7 +257,7 @@
  "src/parse.py": "f89f952f6521ca6ddabb4e7e0c46a60df2dcba22e3ecd6b40f53f059f2e57334",
  "src/retrieval.py": "8139d1cfd3f09268b549c81834961acfba87655404a2a51289e07635da1c1804",
  "src/utils.py": "be34d474a39d5c98b1098043ed0bb119604a6cebbd886ead349bac782f2415ba",
- "tests/test_core.py": "a5a57757d03503227633d5ba928de2b69c303811ab63bfb3a0aaa2e93befb97a",
+ "tests/test_core.py": "b13ce812edafbf4dc01027f4bf3dc7b73858ab85d98b37da0ffb0efe3cc18d28",
  "交付说明.md": "f702d1e3eb855af07bd65ea49da42d240e19958358430acac9d2a6cd53588470",
  "启动.cmd": "90ece4549d45e27b11dca16e0f5995fa967b5a59649d73aacaccd72c0a800f57"
 }
