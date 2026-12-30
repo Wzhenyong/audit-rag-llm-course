@@ -1,6 +1,9 @@
-"""Build FAISS + BM25 index from chunks and save to data/processed/index/.
+"""Build FAISS + BM25 index from chunks and save to an output directory.
 
-Usage: python scripts/build_index.py [chunks_file] [embed_model_name_or_path]
+Usage: python scripts/build_index.py [chunks_file] [embed_model_name_or_path] [out_dir]
+Defaults: chunks_file=data/processed/chunks_index.jsonl, embed_model=src.config.EMBED_MODEL,
+          out_dir=data/processed/index
+Final config: python scripts/build_index.py data/processed/chunks_index.jsonl models/gte-base-zh data/processed/index_gte
 """
 from __future__ import annotations
 

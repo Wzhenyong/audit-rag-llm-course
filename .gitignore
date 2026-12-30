@@ -8,11 +8,10 @@ venv/
 # 模型权重（体积大，通过 scripts/download_models.py 获取）
 models/
 
-# 向量索引（可重建，24MB+，不建议直接推）
-data/processed/index_gte/*.faiss
-data/processed/index_gte/vectors.npy
-data/processed/base_index_bge_small/*.faiss
-data/processed/base_index_bge_small/vectors.npy
+# 向量索引（可重建，完整目录不入库，避免半套索引误导）
+data/processed/index_gte/
+data/processed/base_index_bge_small/
+data/processed/index/
 
 # 原始下载的 PDF/zip（59 篇约 49MB，已在 data/raw/manifest.json 记录来源与哈希）
 data/raw/pdf/
@@ -21,3 +20,4 @@ data/raw/zips/
 # 消融中间大文件与临时缓存
 .cache/
 .tmp/
+jieba.cache*

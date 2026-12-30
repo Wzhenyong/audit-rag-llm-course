@@ -1,5 +1,5 @@
 """Final configuration ablation: E3 retrieval / E4 rerank / E5 top-k on the best
-embedding (gte-base-zh) and best chunking (structure, 512/128).
+embedding (gte-base-zh) and best chunking (structure, 512/64, index_gte).
 
 Run: python scripts/run_ablation_final.py
 """

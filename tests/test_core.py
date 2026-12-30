@@ -4,17 +4,21 @@ Run: python -m unittest discover -s tests -v
 """
 from __future__ import annotations
 
+import hashlib
 import sys
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "scripts"))
 
 from src.chunk import split_sentences, _recursive_split  # noqa: E402
 from src.evaluate import chunk_matches_quote, norm_ws  # noqa: E402
 from src.generate import check_citations, Citation  # noqa: E402
 from src.index import rrf_fuse  # noqa: E402
+from download_corpus import extract_attachments, slugify, safe_pdf_member_basename  # noqa: E402
+from verify_sha256 import verify_entries  # noqa: E402
 
 
 class TestRRF(unittest.TestCase):
@@ -69,6 +73,47 @@ class TestChunking(unittest.TestCase):
         chunks = _recursive_split(text, 80, 20)
         self.assertGreater(len(chunks), 1)
         self.assertLessEqual(len(chunks[1]), 80 + 20)
+
+
+class TestCorpusDownload(unittest.TestCase):
+    def test_extract_attachments_dedup_and_full_title(self):
+        html = (
+            '<p><a href="./W01.pdf">1.</a>'
+            '<a href="./W01.pdf">《中国注册会计师审计准则第<span>1101</span>号》应用指南</a></p>'
+            '<p><a href="./W01.pdf">《重复链接不应重复计入》</a></p>'
+            '<p><a href="./W02.zip">3.23项准则打包</a></p>'
+        )
+        atts = extract_attachments(html, "https://www.cicpa.org.cn/xxfb/tzgg/202304/t.html")
+        self.assertEqual(len(atts), 2)
+        self.assertEqual(atts[0][0], "https://www.cicpa.org.cn/xxfb/tzgg/202304/W01.pdf")
+        self.assertEqual(atts[0][1], "《中国注册会计师审计准则第1101号》应用指南")
+        self.assertEqual(atts[1][1], "3.23项准则打包")
+
+    def test_slugify_and_zip_member_safety(self):
+        self.assertEqual(slugify('a/b:c*d?e"f.pdf', "x"), "a_b_c_d_e_f.pdf")
+        self.assertEqual(safe_pdf_member_basename("../evil.pdf"), "evil.pdf")
+        self.assertEqual(safe_pdf_member_basename("dir/sub/../inner.pdf"), "inner.pdf")
+        self.assertIsNone(safe_pdf_member_basename("__MACOSX/._1.pdf"))
+        self.assertIsNone(safe_pdf_member_basename("说明.txt"))
+        self.assertEqual(safe_pdf_member_basename("准则/3.1.第1101号.pdf"), "3.1.第1101号.pdf")
+
+
+class TestVerifySha(unittest.TestCase):
+    def test_verify_entries(self):
+        content = b"hello rag"
+        digest = hashlib.sha256(content).hexdigest()
+        # README.md exists in project root; verify real digest path and missing path
+        real_sha = hashlib.sha256((ROOT / "README.md").read_bytes()).hexdigest()
+        self.assertTrue(content and digest)  # keep hashlib import meaningful
+        ok, mismatch, missing = verify_entries(ROOT, {
+            "README.md": real_sha,
+            "__nonexistent_file_for_test__.txt": real_sha,
+        })
+        self.assertEqual(ok, ["README.md"])
+        self.assertEqual(missing, ["__nonexistent_file_for_test__.txt"])
+        self.assertEqual(mismatch, [])
+        ok2, mm2, _ = verify_entries(ROOT, {"README.md": "0" * 64})
+        self.assertEqual((ok2, mm2), ([], ["README.md"]))
 
 
 if __name__ == "__main__":
